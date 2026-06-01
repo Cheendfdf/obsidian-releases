@@ -231,6 +231,13 @@
     "repo": "agathauy/wikilinks-to-mdlinks-obsidian"
   },
   {
+    "id": "marginnote-sync",
+    "name": "MarginNote Sync",
+    "author": "Cheendfdf",
+    "description": "Sync annotations, notes, and mind maps from MarginNote 4 to Obsidian",
+    "repo": "Cheendfdf/marginnote-obsidian-sync"
+  },
+  {
     "id": "music-code-blocks",
     "name": "ABC Music Notation",
     "author": "abcjs-music",
